@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gamma DICOM Viewer: privacy policy</title>
+<style>
+:root { color-scheme: light dark; --fg: #1b1d21; --bg: #ffffff; --muted: #5a606b; --line: #d9dce1; }
+@media (prefers-color-scheme: dark) { :root { --fg: #e6e8eb; --bg: #15171b; --muted: #a2a8b3; --line: #2c3038; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 1rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+ul { padding-left: 1.25rem; }
+li { margin: 0.4rem 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Gamma DICOM Viewer: privacy policy</h1>
+<p>Last updated: 2026-12-03</p>
+<p>Gamma DICOM Viewer is a free Android app for viewing radiological images (DICOM) for teaching, training and case discussion; not for diagnosis or treatment decisions. This policy says what the app does with data. In short: <strong>nothing leaves your phone unless you share an export yourself, and the app has no analytics, no tracking and no advertising.</strong></p>
+<h2>What the app does not do</h2>
+<ul>
+<li><strong>It does not use the internet.</strong> The app does not ask Android for internet access, so Android does not let it connect to any server. There is no account and no sign-in.</li>
+<li><strong>It collects nothing.</strong> The developer receives no images, no study data, no usage statistics, no device identifiers and no location. The app contains no analytics, crash-reporting, tracking or advertising library.</li>
+<li><strong>It does not copy your studies.</strong> The app reads your DICOM files where they are, in the folders you allow or the files you open with it. It does not copy them into its own storage, does not unpack ZIP files to storage, and does not keep a study or an image after you close it.</li>
+<li><strong>It asks for no permission.</strong> It does not request access to all files, photos, media, camera, microphone, contacts or location.</li>
+</ul>
+<h2>What the app keeps on your phone</h2>
+<p>Only these, all in the app's private storage, which other apps cannot read:</p>
+<ul>
+<li><strong>Its settings</strong>: the default layout, the default MP4 speed, whether images open anonymised, and the version of the first-start statement you agreed to.</li>
+<li><strong>The list of folders you allowed</strong>: for each folder, Android's address for it and its name, so the app can list it again after a restart. Android itself also keeps the permission you gave for these folders. You can remove a folder in the app's settings ("Forget"), which also gives the permission back to Android; the files in the folder are not touched.</li>
+<li><strong>Exports waiting for the share sheet</strong>: when you share an export, the file is written to a folder in the app's cache so that the app you choose can read it. This folder is emptied every time the app starts, and when an export fails or is cancelled.</li>
+</ul>
+<p>The app turns off Android's cloud backup, so these settings are not copied to your Google account backup. Uninstalling the app deletes all of the above.</p>
+<h2>When data leaves the phone</h2>
+<p>Only when you start it:</p>
+<ul>
+<li><strong>Share</strong>: the app opens Android's share sheet with the exported file, and you choose the receiving app (for example a messenger or e-mail). From then on, that app's own privacy policy applies.</li>
+<li><strong>Save</strong>: the app writes the export into a folder on your phone that you allowed.</li>
+</ul>
+<p>Exports are made to carry no patient data. Pictures (PNG, JPG) and videos (MP4) carry only image pixels, no DICOM header data. DICOM exports are always anonymised: the header data listed by the DICOM Basic Confidentiality Profile (PS3.15) is removed or replaced, private tags are removed and new identifiers are made. File names are made by the app from numbers only. <strong>The app cannot find text that is burned into the image pixels.</strong> Use the black-out rectangles for it, and look at every export before you share it.</p>
+<h2>Technical messages</h2>
+<p>The app writes short technical messages to Android's system log (for example "an export finished, 12 files"). They contain only fixed event names and numbers, never a file name, a folder, a study description or any other text from your files. They stay on the phone.</p>
+<h2>Google Play</h2>
+<p>If you installed the app from Google Play, Google may collect data about the installation and, if you allowed it in your phone's settings, crash reports, under Google's own privacy policy. The developer sees only the summaries Google shows in the Play Console (such as the number of installs and of crashes). The app itself sends nothing.</p>
+<h2>Children</h2>
+<p>The app is meant for adults who work with medical images. It is not directed at children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version replaces this text, in the app and on the policy's public page, with a new date. If the app ever starts to send data anywhere, this policy and the app's first-start statement will say so before it happens.</p>
+<h2>Contact</h2>
+<p>yujideluca.comercial@gmail.com</p>
+<footer>Gamma DICOM Viewer, an Android app by GYtech. This page is the app's privacy policy; the app shows the same text on its Privacy page.</footer>
+</main>
+</body>
+</html>
