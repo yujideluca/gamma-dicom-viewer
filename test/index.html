@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gamma DICOM Viewer: join the test</title>
+<style>
+:root { color-scheme: light dark; --fg: #1b1d21; --bg: #ffffff; --muted: #5a606b; --line: #d9dce1; --btn: #6a2a7a; --btn-fg: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --fg: #f2e9f3; --bg: #1d0f20; --muted: #cb9bca; --line: #944795; --btn: #44d9dd; --btn-fg: #0d2a2b; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.1rem 4rem; }
+h1 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 .25rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+p.muted, li small { color: var(--muted); }
+nav a { margin-right: 1rem; }
+ol.steps { list-style: none; padding: 0; counter-reset: s; }
+ol.steps > li { counter-increment: s; border: 1px solid var(--line); border-radius: 12px; padding: 1rem; margin: 0 0 .8rem; }
+ol.steps > li::before { content: counter(s); display: inline-block; width: 1.8rem; height: 1.8rem; line-height: 1.8rem; text-align: center; border-radius: 50%; background: var(--btn); color: var(--btn-fg); font-weight: 700; margin-right: .5rem; }
+a.btn { display: block; margin: .7rem 0 .3rem; padding: .85rem 1rem; text-align: center; background: var(--btn); color: var(--btn-fg); border-radius: 10px; text-decoration: none; font-weight: 700; }
+a { color: inherit; }
+section { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: .5rem; }
+section:first-of-type { border-top: 0; margin-top: 1rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Gamma DICOM Viewer: join the test</h1>
+<p class="muted">Android app for teaching, training and case discussion; not for diagnosis or treatment decisions.</p>
+<nav><a href="#pt">Português</a><a href="#en">English</a><a href="#de">Deutsch</a></nav>
+
+<section id="pt" lang="pt-BR">
+<h2>Como entrar no teste</h2>
+<p>Faça os três passos <strong>no celular</strong>, sempre com a <strong>mesma conta Google</strong> que você usa na Play Store.</p>
+<ol class="steps">
+<li><strong>Entre no grupo de testadores.</strong>
+<a class="btn" href="https://groups.google.com/g/gamma-dicom-viewer-testers">Abrir o grupo</a>
+Na página, toque em <strong>“Participar do grupo”</strong> e confirme. Deu certo quando esse botão some. <small>Se aparecer um aviso de que você não tem permissão para ver o conteúdo, pode ignorar: o grupo não tem mensagens.</small></li>
+<li><strong>Aceite o teste.</strong>
+<a class="btn" href="https://play.google.com/apps/testing/io.github.yujideluca.gammadicomviewer">Tornar-se testador</a>
+Toque em <strong>“Tornar-se testador”</strong>. <small>Se aparecer “App not available”, o passo 1 não foi concluído ou a conta é outra: confira a conta no canto superior direito. Às vezes leva alguns minutos depois de entrar no grupo.</small></li>
+<li><strong>Instale o app.</strong>
+<a class="btn" href="https://play.google.com/store/apps/details?id=io.github.yujideluca.gammadicomviewer">Abrir na Play Store</a></li>
+</ol>
+<h2>Imagens para testar</h2>
+<p>Exemplos públicos e anônimos do The Cancer Imaging Archive. Toque para baixar o arquivo ZIP; depois, no app, toque em <strong>“Open files”</strong> e escolha o ZIP (não precisa descompactar).</p>
+<ul>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.154145667275877028481803780474924381285">RM de crânio, T1 3D</a> <small>(176 imagens, 9 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.7308.2101.203002521314946007603842576868">RM de próstata, T2 axial</a> <small>(20 imagens, 3 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.9999.103.3144050301958868320974875419705">Radiografia de tórax</a> <small>(1 imagem, 3 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.826.0.1.3680043.2.1125.1.32357178830232855083017786585528696">TC de abdome</a> <small>(466 imagens, 125 MB, use Wi-Fi)</small></li>
+</ul>
+</section>
+
+<section id="en" lang="en">
+<h2>How to join the test</h2>
+<p>Do the three steps <strong>on your phone</strong>, always with the <strong>same Google account</strong> you use in the Play Store.</p>
+<ol class="steps">
+<li><strong>Join the testers group.</strong>
+<a class="btn" href="https://groups.google.com/g/gamma-dicom-viewer-testers">Open the group</a>
+On the page, tap <strong>“Join group”</strong> and confirm. It worked when that button is gone. <small>If a notice says you have no permission to view the content, ignore it: the group has no messages.</small></li>
+<li><strong>Accept the test.</strong>
+<a class="btn" href="https://play.google.com/apps/testing/io.github.yujideluca.gammadicomviewer">Become a tester</a>
+Tap <strong>“Become a tester”</strong>. <small>If you see “App not available”, step 1 is not finished or the account is another one: check the account at the top right. It can take a few minutes after joining the group.</small></li>
+<li><strong>Install the app.</strong>
+<a class="btn" href="https://play.google.com/store/apps/details?id=io.github.yujideluca.gammadicomviewer">Open in the Play Store</a></li>
+</ol>
+<h2>Images to test with</h2>
+<p>Public, anonymised examples from The Cancer Imaging Archive. Tap to download the ZIP file; then tap <strong>“Open files”</strong> in the app and choose the ZIP (do not unpack it).</p>
+<ul>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.154145667275877028481803780474924381285">Head MRI, 3D T1</a> <small>(176 images, 9 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.7308.2101.203002521314946007603842576868">Prostate MRI, axial T2</a> <small>(20 images, 3 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.9999.103.3144050301958868320974875419705">Chest X-ray</a> <small>(1 image, 3 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.826.0.1.3680043.2.1125.1.32357178830232855083017786585528696">Abdominal CT</a> <small>(466 images, 125 MB, use Wi-Fi)</small></li>
+</ul>
+</section>
+
+<section id="de" lang="de">
+<h2>So nimmst du am Test teil</h2>
+<p>Mach die drei Schritte <strong>auf dem Handy</strong>, immer mit <strong>demselben Google-Konto</strong>, das du im Play Store benutzt.</p>
+<ol class="steps">
+<li><strong>Der Tester-Gruppe beitreten.</strong>
+<a class="btn" href="https://groups.google.com/g/gamma-dicom-viewer-testers">Gruppe öffnen</a>
+Auf der Seite auf <strong>„Gruppe beitreten“</strong> tippen und bestätigen. Es hat geklappt, wenn dieser Knopf weg ist. <small>Ein Hinweis, dass du den Inhalt nicht sehen darfst, ist normal: Die Gruppe hat keine Nachrichten.</small></li>
+<li><strong>Den Test annehmen.</strong>
+<a class="btn" href="https://play.google.com/apps/testing/io.github.yujideluca.gammadicomviewer">Tester werden</a>
+Auf <strong>„Tester werden“</strong> tippen. <small>Bei „App not available“ ist Schritt 1 nicht fertig oder es ist ein anderes Konto: oben rechts das Konto prüfen. Nach dem Beitritt kann es einige Minuten dauern.</small></li>
+<li><strong>Die App installieren.</strong>
+<a class="btn" href="https://play.google.com/store/apps/details?id=io.github.yujideluca.gammadicomviewer">Im Play Store öffnen</a></li>
+</ol>
+<h2>Bilder zum Testen</h2>
+<p>Öffentliche, anonymisierte Beispiele von The Cancer Imaging Archive. Antippen lädt die Zip-Datei; danach in der App auf <strong>„Open files“</strong> tippen und die Zip-Datei wählen (nicht entpacken).</p>
+<ul>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.154145667275877028481803780474924381285">MRT Kopf, T1 3D</a> <small>(176 Bilder, 9 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.7308.2101.203002521314946007603842576868">MRT Prostata, T2 axial</a> <small>(20 Bilder, 3 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.3.6.1.4.1.14519.5.2.1.9999.103.3144050301958868320974875419705">Röntgen Thorax</a> <small>(1 Bild, 3 MB)</small></li>
+<li><a href="https://services.cancerimagingarchive.net/nbia-api/services/v1/getImage?SeriesInstanceUID=1.2.826.0.1.3680043.2.1125.1.32357178830232855083017786585528696">CT Abdomen</a> <small>(466 Bilder, 125 MB, WLAN nutzen)</small></li>
+</ul>
+</section>
+
+<section>
+<p class="muted">Sample images: collections ReMIND, Prostate-3T, COVID-19-AR and Pancreas-CT of The Cancer Imaging Archive, licences CC BY 3.0 and CC BY 4.0; each ZIP holds its licence text. <a href="../">Privacy policy</a></p>
+</section>
+</main>
+</body>
+</html>
